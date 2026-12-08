@@ -1,4 +1,9 @@
 ## Hi there 👋
+<div align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
 
 <!--
 **80i80/80i80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
